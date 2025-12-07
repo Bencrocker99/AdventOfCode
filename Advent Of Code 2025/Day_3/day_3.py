@@ -4,8 +4,7 @@ PART_A_NUMBER_OF_BATTERIES_TO_TURN_ON = 2
 PART_B_NUMBER_OF_BATTERIES_TO_TURN_ON = 12
 
 def get_day_3_solutions(file: list[str]) -> tuple[int, int]:
-    part_a_maximum_joltages = []
-    part_b_maximum_joltages = []
+    part_a_maximum_joltages, part_b_maximum_joltages = [], []
 
     for line in file:
         part_a_maximum_joltages.append(get_maximum_joltage(line, PART_A_NUMBER_OF_BATTERIES_TO_TURN_ON))
